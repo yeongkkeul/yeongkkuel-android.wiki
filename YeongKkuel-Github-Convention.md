@@ -20,3 +20,11 @@
 ```markdown
 feat/#90: add MainActivity
 ```
+
+## Branch Guideline
+### **- master 브랜치(배포용)**
+### **- develop 브랜치(개발용)**
+### **- feature/#이슈번호(각자 기능 개발할 때 생성할 브랜치 이름 양식)**
+
+- 각자 브랜치 생성 후 develop 브랜치에 merge하고 실제 배포는 master 브랜치에서 진행한다.
+- 브랜치 이름은 이슈 번호로 지정한다.
